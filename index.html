@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="msg-cont hide">
+        <p id="win-mes">Winner</p>
+        <button id="newgame" class="btn">New Game</button>
+    </div>
+
+    <main>
+        <header class="header">
+            <h1>Tic Tac Toe</h1>
+            <div class="turn-indicator">
+                Turn: <span id="current-turn">O</span>
+            </div>
+            <div class="scoreboard">
+                <div class="score">Player O: <span id="score-o">0</span></div>
+                <div class="score">Player X: <span id="score-x">0</span></div>
+            </div>
+        </header>
+        
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        
+        <button id="reset" class="btn">Reset Game</button>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
